@@ -1,0 +1,38 @@
+# How to contribute to usefulaaltomap
+
+## Contribute to OpenStreetMap
+
+OpenStreetMap is an international community project to map the world.
+Our primary data comes from there, and we encourage everyone to
+contribute to it there.  However, OSM is already very detailed in the
+Helsinki region, so it can be hard to find something to contribute to.
+
+Data about actual real-world objects (something that physically exists
+in a fixed location) should go into OSM.  Logical organizations, for
+example departments, should be in our data.  Things like rooms are a
+good question: there are some indoor mapping initiatives, but they
+don't seem to be very developed yet.  We will just see what happens.
+
+Please contribute to OSM responsibly.
+
+## Contribute to our data
+
+Our data is stored in .yml (YAML) files.  For the most part, open up and follow the examples.  Note that indents matter.  The .yml file includes all objects that should be on the map.  Many objects are just an `osm: $osm_id` link, which says take the data/outline from OSM.  When information is listed in our data, it takes precedence over the openstreetmap data.
+
+The key data tags are below.  Everything is optional.
+```
+  - id: cs                             # Some unique identifier, a string.  
+    name:                              # Most common name.  Defaults to fi,en,sv in that order.
+    name_fi:                           # Names in different languages.  All optional
+    name_en:
+    name_sv:
+    aliases: ['T', 'Subway Building']
+    osm: 91227662                      # The OpenStreetMap object ID.
+    latlon: [NN.NNNN, NN.NNNN]         # Latitude and longitude (default: take from OSM)
+    outline: [[A,B], [C,D], ...]       # Outline of building (default: from OSM)
+    children:                          # Things that are inside this location.
+      - name: Paniikki
+        type: room
+```
+
+To find an OSM id, go to openstreetmap.org.  On the left side, you can find a "layers" selection, add "map data".  Select the object you and you can find the OSM id in the data that comes up (at the very top in the title).
