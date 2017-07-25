@@ -5,7 +5,7 @@
 OpenStreetMap is an international community project to map the world.
 Our primary data comes from there, and we encourage everyone to
 contribute to it there.  However, OSM is already very detailed in the
-Helsinki region, so it can be hard to find something to contribute to.
+Helsinki region, so it can be hard to find something to contribute to.  Most data which is not somehow Alto-specific should go into OSM, not our map.
 
 Data about actual real-world objects (something that physically exists
 in a fixed location) should go into OSM.  Logical organizations, for
@@ -14,6 +14,17 @@ good question: there are some indoor mapping initiatives, but they
 don't seem to be very developed yet.  We will just see what happens.
 
 Please contribute to OSM responsibly.
+
+The following are the most important OSM tags for us:
+```
+name
+name:fi
+name:en
+name:sv
+addr:housenumber
+addr:street
+```
+Also, let's try to have all walking paths, bike racks, primary entrances, possibly internal corridors.  Where it is relevant, opening hours are nice to have.
 
 ## Contribute to our data
 
@@ -26,11 +37,14 @@ The key data tags are below.  Everything is optional.
     name_fi:                           # Names in different languages.  All optional
     name_en:
     name_sv:
-    aliases: ['T', 'Subway Building']
+    aliases: ['T', 'Subway Building']  # Other things this is called
     osm: 91227662                      # The OpenStreetMap object ID.
-    latlon: [NN.NNNN, NN.NNNN]         # Latitude and longitude (default: take from OSM)
-    outline: [[A,B], [C,D], ...]       # Outline of building (default: from OSM)
-    children:                          # Things that are inside this location.
+    osm:                               # This form is used if the outline is in a different object from metadata (name, address, etc).  rel= is used to say this is a relation, not a way.
+       outline: 123456
+       metadata: rel=56789
+    latlon: [NN.NNNN, NN.NNNN]         # Latitude and longitude (default: take from OSM), usually left off for buildings.
+    outline: [[A,B], [C,D], ...]       # Outline of building (default: from OSM), usually left ouff
+    children:                          # Things that are inside this location.  Each inner object has same format as this.
       - name: Paniikki
         type: room
 ```
