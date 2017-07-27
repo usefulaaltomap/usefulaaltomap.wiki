@@ -8,8 +8,8 @@ contribute to it there.  However, OSM is already very detailed in the
 Helsinki region, so it can be hard to find something to contribute to.  Most data which is not somehow Alto-specific should go into OSM, not our map.
 
 Data about actual real-world objects (something that physically exists
-in a fixed location) should go into OSM.  Logical organizations, for
-example departments, should be in our data.  Things like rooms are a
+in a fixed location and is verifiable) should go into OSM.  Logical organizations, for
+example departments, should be in our data (though there are some OSM tags for this...).  Things like rooms are a
 good question: there are some indoor mapping initiatives, but they
 don't seem to be very developed yet.  We will just see what happens.
 
@@ -37,7 +37,10 @@ layer:                    # Layer for bridge, etc. crossings.
 #(not usually needed: addr:postcode, addr:city, addr:country) 
 ```
 
-Also, let's try to have all walking paths, bike racks, primary entrances, possibly internal corridors.  Where it is relevant, opening hours are nice to have.
+All other things (non-buildings) can be found in the OSM wiki.  Let's try to have all walking paths, bike racks, primary entrances, possibly internal corridors.  Where it is relevant, opening hours are nice to have.  All of the key student village places (which have an actual location and are verifiable in local material, and there's a good reason to have them marked separately).  There is no minimum notability in OSM, so anything can be mapped (but let's try to keep it useful and consistent).
+
+* http://wiki.openstreetmap.org/wiki/WikiProject_Finland
+* 
 
 ## Contribute to our data
 
