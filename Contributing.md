@@ -19,11 +19,24 @@ The following are the most important OSM tags for us:
 ```
 name
 name:fi
-name:en
+name:en                   # don't use int_name anymore
 name:sv
 addr:housenumber
 addr:street
+level:                    # floor of POIs  Note: 0=ground level, 1=one up
+building=university
 ```
+Possibly useful tags:
+```
+alt_name: name1;name2     # can be used for local names, but ones below are preferable
+old_name:
+official_name:
+short_name:
+building:levels:          # Height of building.  Partially underground and roof don't count.
+layer:                    # Layer for bridge, etc. crossings.
+#(not usually needed: addr:postcode, addr:city, addr:country) 
+```
+
 Also, let's try to have all walking paths, bike racks, primary entrances, possibly internal corridors.  Where it is relevant, opening hours are nice to have.
 
 ## Contribute to our data
@@ -32,16 +45,15 @@ Our data is stored in .yml (YAML) files.  For the most part, open up and follow 
 
 The key data tags are below.  Everything is optional.
 ```
-  - id: cs                             # Some unique identifier, a string.  
+  - id: cs                             # Some unique identifier, a string.  Either id or name *must* be specified.
     name:                              # Most common name.  Defaults to fi,en,sv in that order.
     name_fi:                           # Names in different languages.  All optional
     name_en:
     name_sv:
     aliases: ['T', 'Subway Building']  # Other things this is called
     osm: 91227662                      # The OpenStreetMap object ID.
-    osm:                               # This form is used if the outline is in a different object from metadata (name, address, etc).  rel= is used to say this is a relation, not a way.
-       outline: 123456
-       metadata: rel=56789
+    osm_meta: rel=NNNN                 # OSM element that has the names and other metadata
+                                       # Note: if the OSM element is not a "way", you must include the element type: node=12365 or rel=12365.
     latlon: [NN.NNNN, NN.NNNN]         # Latitude and longitude (default: take from OSM), usually left off for buildings.
     outline: [[A,B], [C,D], ...]       # Outline of building (default: from OSM), usually left ouff
     children:                          # Things that are inside this location.  Each inner object has same format as this.
