@@ -13,7 +13,7 @@ example departments, should be in our data (though there are some OSM tags for t
 good question: there are some indoor mapping initiatives, but they
 don't seem to be very developed yet.  We will just see what happens.
 
-Please contribute to OSM responsibly.
+Please contribute to OSM responsibly.  Never copy from any other maps or material: only use what you find on the ground or know from local knowledge.
 
 The following are the most important OSM tags for us:
 ```
@@ -24,29 +24,35 @@ name:sv
 addr:housenumber
 addr:street
 level:                    # floor of POIs  Note: 0=ground level, 1=one up
-building=university
+opening_hours             # Ex: Mo-Fr 08:30-20:00
+                          # Ex: Mo-Th 11:00-15:00; Fr 11:00-14:00
+                          # Ex: Mo-Th 11:00-15:00; Fr 11:00-14:00; Jul Mo-Fr 11:00-14:00
+loc_name: 
+building:levels:          # Height of building.  Fully underground and roof don't count.
+building=university       # indicating this is a University building  (remove amenity=university)
+entrance=yes              # with entrances, addr:housenumber=1A, addr:street=Otakaari.  At least primary ones.
+entrance=main
 ```
 Possibly useful tags:
 ```
 alt_name: name1;name2     # can be used for local names, but ones below are preferable
 old_name:
-official_name:
+official_name:            # If what is written on maps is different from official.
 short_name:
-building:levels:          # Height of building.  Partially underground and roof don't count.
 layer:                    # Layer for bridge, etc. crossings.
 #(not usually needed: addr:postcode, addr:city, addr:country) 
 ```
 
-All other things (non-buildings) can be found in the OSM wiki.  Let's try to have all walking paths, bike racks, primary entrances, possibly internal corridors.  Where it is relevant, opening hours are nice to have.  All of the key student village places (which have an actual location and are verifiable in local material, and there's a good reason to have them marked separately).  There is no minimum notability in OSM, so anything can be mapped (but let's try to keep it useful and consistent).
+Instructions for tagging anything else (non-buildings) can be found in the OSM wiki.  Let's try to have all walking paths, bike racks, primary entrances, possibly main internal corridors.  Where it is relevant, opening hours are nice to have.  All of the key student village places (which have an actual location and are verifiable in local material, and there's a good reason to have them marked separately).  There is no minimum notability in OSM, so anything that actually exists and is verifiable can be mapped (but let's try to keep it useful and consistent).
 
 * http://wiki.openstreetmap.org/wiki/WikiProject_Finland
-* 
+* The main OSM site has an online editor that guides you through the process: https://www.openstreetmap.org/
 
 ## Contribute to our data
 
 Our data is stored in .yml (YAML) files.  For the most part, open up and follow the examples.  Note that indents matter.  The .yml file includes all objects that should be on the map.  Many objects are just an `osm: $osm_id` link, which says take the data/outline from OSM.  When information is listed in our data, it takes precedence over the openstreetmap data.
 
-The key data tags are below.  Everything is optional.
+The key data tags are below.  Everything is optional and comes from OSM if not here.  Try to add to OSM primarily.
 ```
   - id: cs                             # Some unique identifier, a string.  Either id or name *must* be specified.
     name:                              # Most common name.  Defaults to fi,en,sv in that order.
@@ -65,3 +71,5 @@ The key data tags are below.  Everything is optional.
 ```
 
 To find an OSM id, go to openstreetmap.org.  On the left side, you can find a "layers" selection, add "map data".  Select the object you and you can find the OSM id in the data that comes up (at the very top in the title).
+
+* https://github.com/usefulaaltomapfi/usefulaaltomap/blob/master/otaniemi.yml
