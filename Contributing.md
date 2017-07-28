@@ -1,5 +1,10 @@
 # How to contribute to usefulaaltomap
 
+# Summary
+* Mainly contribute to OpenStreetMap where possible: names, opening hours, walking paths, etc.
+* Add Aalto organizational units to our data, also Aalto building number, building notes, etc
+* Make to print and fill out: http://usefulaaltomap.fi/files/atlas-1.pdf
+
 ## Contribute to OpenStreetMap
 
 OpenStreetMap is an international community project to map the world.
