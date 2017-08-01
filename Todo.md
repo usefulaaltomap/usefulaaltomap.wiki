@@ -12,6 +12,7 @@
 - [ ] Add entrance information to frontend.
 - [ ] Static building list.  For lookups without javascript. (jinja2 template)
 - [ ] Guidance page that describes the site and how to navigate at Aalto.
+- [ ] opening_hours.js: parse opening hours and make some good use of them.  But how?
 
 # Low priority
 - [ ] Permanent links to multiple buildings, with overlays of the names?  Something that can be saved and used on other sites, e.g. "this festival uses these buildings".
