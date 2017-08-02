@@ -17,3 +17,4 @@
 # Low priority
 - [ ] Permanent links to multiple buildings, with overlays of the names?  Something that can be saved and used on other sites, e.g. "this festival uses these buildings".
 - [ ] Changing language
+- [ ] Don't link js from all over
