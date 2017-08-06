@@ -1,6 +1,7 @@
 # High priority
 - [x] Permanent links
 - [x] Mobile: search bar blocks the building name in side panel.
+- [ ] Add map labels.  `get_lang(data, 'label')` should be displayed on the map.  This is generally one word, usually name + `\n` + R-number.
 
 # Medium priority
 - [ ] Work out the optimal UI
