@@ -2,7 +2,12 @@
 - [x] Permanent links
 - [x] Mobile: search bar blocks the building name in side panel.
 - [ ] Add map labels.  `get_lang(data, 'label')` should be displayed on the map.  This is generally one word, usually name + `\n` + R-number.
-- [ ] Don't hide map when searching.  Zoom to the thing and highlight somehow.  Also make sure that it's useful on mobile.
+- [ ] UI stuff
+  - [ ] Don't hide map when a building is selected.  Can we re-allow scrolling here?
+  - [ ] When a building is highlighted, remove all other building outlines (the darker border is not enough)
+  - [ ] Create highlight/unhighlight functions, to abstract the labeling.  Three modes: unhighlight(if needed), highlight=selected, highlight=shown (default)
+- [ ] When first navigating to the page (or nothing selected), have a sidebar with some standard info.
+
 
 # Medium priority
 - [ ] Work out the optimal UI
@@ -15,7 +20,7 @@
   - [ ] Other major units which should be labeled?
   - [ ] For departments, somehow label "primary" offices?
 - [ ] Resolve the "physical location" vs "organization" issue.  Make sure this is consistent in the data and UI.
-- [ ] Some standard sidebar by default with some sort of basic information.
+
 
 # Wishlist, varying priorities
 - [ ] All eating places on map
