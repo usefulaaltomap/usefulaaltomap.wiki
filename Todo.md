@@ -23,6 +23,7 @@
 
 
 # Wishlist, varying priorities
+- [ ] Sort items in the search list.  Put buildings first, the units, then services and other.
 - [ ] All eating places on map
 - [ ] Opening hours of all building, restaurants, libraries
 - [ ] Add entrance information to frontend.
