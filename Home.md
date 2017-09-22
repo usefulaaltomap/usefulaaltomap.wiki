@@ -13,8 +13,6 @@ Attention Aalto staff: we would be happy for this to become an official Aalto pr
 
 # How to contribute
 
-See the page [[Contributing]]
-
 * Promote usefulaaltomap.fi: tell people about it and encourage people to use it.  Ask Aalto to make it official.
 * Help us collect data!
   * Become an area consultant - we need people who know each area of campus so that we can get updates.
@@ -25,3 +23,5 @@ See the page [[Contributing]]
 * Contribute on Github
   * Use the github issue tracker
   * Read about the data format and contribute directly: [Instructions for contributing](Contributing)
+
+See the page [[Contributing]].  If anyone wants to do a larger project (e.g. course project redesigning things, new view, etc.), then contact us and we are glad to help.
