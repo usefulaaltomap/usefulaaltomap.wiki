@@ -5,7 +5,7 @@
 * Add Aalto organizational units to our data, also Aalto building number, building notes, etc
 * Make to print and fill out: http://usefulaaltomap.fi/files/atlas-1.pdf
 
-## Contribute to OpenStreetMap
+# Contribute to OpenStreetMap
 
 OpenStreetMap is an international community project to map the world.
 Our primary data comes from there, and we encourage everyone to
@@ -53,7 +53,36 @@ Instructions for tagging anything else (non-buildings) can be found in the OSM w
 * http://wiki.openstreetmap.org/wiki/WikiProject_Finland
 * The main OSM site has an online editor that guides you through the process: https://www.openstreetmap.org/
 
-## Contribute to our data
+
+## Custom OSM tags
+We want to use standard openstreetmap tags as much as possible, but we have some we are focusing on.
+
+Note: the git repo has some JOSM presets for these.
+
+### Rooms
+We tag important rooms like classrooms.  We are focusing on the public ones, but anything is fair game.
+```
+room=class         # I have just used room=class so far.
+name=              # Whatever name is: "U9", "T4", "Name", "U9 Nokia"
+ref=               # Room number.  I try to get this for all rooms too, it's more useful
+level=1            # floor number minus one
+access=university  # Usually put this for all rooms.  Would be access=private for things in a non-public space.
+```
+
+### Printers
+I try to map the public secureprint printers so far: public meaning ones which general students could use without walking into a place which is primarily for a limited group of people.  Other printers could still be added with access=private.
+```
+amenity=printer       # Basic OSM tag
+printer=secureprint   # We only capture printers with this
+name=                 # Always (or usually) nothing
+ref=                  # Room number, or closest room
+level=                # Floor minus 1
+access=university     # if it wouldn't be strange for a student to use it
+access=private        # if it is in a organizational unit's own space and location shouldn't be in the default lists
+description=          # Details on printer, like how to find it 
+```
+
+# Contribute to our data
 
 Our data is stored in .yml (YAML) files.  For the most part, open up and follow the examples.  Note that indents matter.  The .yml file includes all objects that should be on the map.  Many objects are just an `osm: $osm_id` link, which says take the data/outline from OSM.  When information is listed in our data, it takes precedence over the openstreetmap data.
 
