@@ -28,3 +28,7 @@ Physical:
 Organizational:
 * Important service points (Name, room number, floor number, openinghours)
 * Departments/schools/units and their corresponding buildings (what should be included?  Currently we are trying to do things large enough to be useful, which is subjective.)
+
+Other things we could start collecting and using:
+* Bike parking locations (+capacity)
+* Car parking locations (by permit type, + capacity)
