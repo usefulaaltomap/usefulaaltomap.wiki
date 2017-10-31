@@ -2,6 +2,19 @@
 
 This is a collaborative, open-source project: please contribute data, and if you want, code or design!
 
+# Features
+* Searchable by location.  Unlimited number and types of objects.
+* Tri-lingual names
+* Objects can have names as well as common aliases.
+* Includes organization units and their respective locations.  Can include other metadata.
+* Indoor and outdoor paths, including routing (many paths label wheelchair accessibility).
+* Entrances, including wheelchair accessibility.
+* Key indoor services and locations, including opening hours and exact locations on the map.
+* Group views, e.g. see all [public secureprint printers](http://usefulaaltomap.fi/#!/select/secureprint).
+* Data shared with HSL journey planner.  Can do one-click to go to OpenStreetMap, HSL, or Google routing to any location.  HSL can even tell you how to go through buildings now.
+* Support for more services, such as guest parking, bike racks, etc.
+* All data open source and anyone can contribute easily.  
+
 # Principles
 **Useful and including real names**.  Aalto has been systematically removing and switching names of buildings, to the point where existing maps don't reflect how people actually talk about buildings and locations.  At least we will document the names people use, and preferably direct people to what is most common.
 
@@ -13,7 +26,7 @@ Attention Aalto staff: we would be happy for this to become an official Aalto pr
 
 # How to contribute
 
-* Promote usefulaaltomap.fi: tell people about it and encourage people to use it.  Ask Aalto to make it official.
+* Promote usefulaaltomap.fi: tell people about it and encourage people to use it.  Ask Aalto to make it official.  Post [flyers](http://usefulaaltomap.fi/flyer.pdf).
 * Help us collect data!
   * Become an area consultant - we need people who know each area of campus so that we can get updates.
   * Use the form which is linked from any of the map pages.  You can submit anything here and we'll look at it.
