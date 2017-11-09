@@ -14,6 +14,7 @@ This is a collaborative, open-source project: please contribute data, and if you
 * Data shared with HSL journey planner.  Can do one-click to go to OpenStreetMap, HSL, or Google routing to any location.  HSL can even tell you how to go through buildings now.
 * Support for more services, such as guest parking, bike racks, etc.
 * All data open source and anyone can contribute easily using standard open-source platforms.  Data separated between fully public OpenStreetMap data and our own campus-specific data.  Supporting Aalto's openness.
+* Doesn't track you.  Browser-only webapp, so doesn't even collect information on what people search for and view.  Statistics can be added later, but only in a privacy-preserving manner.
 
 # Principles
 **Useful and including real names**.  Aalto has been systematically removing and switching names of buildings, to the point where existing maps don't reflect how people actually talk about buildings and locations.  At least we will document the names people use, and preferably direct people to what is most common.
