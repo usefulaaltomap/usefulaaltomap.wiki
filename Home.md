@@ -8,7 +8,7 @@ This is a collaborative, open-source project: please contribute data, and if you
 * Objects can have names as well as common aliases, e.g. [the F building](http://usefulaaltomap.fi/#!/select/F)
 * Includes organization units and their respective locations.  Can include other metadata.  e.g. [School of Science](http://usefulaaltomap.fi/#!/select/SCI)
 * Indoor and outdoor paths, including routing (many paths label wheelchair accessibility).
-* Entrances, including wheelchair accessibility.
+* Entrances, including wheelchair accessibility. e.g. [CS building](http://usefulaaltomap.fi/#!/select/T)
 * Key indoor services and locations, including opening hours and exact locations on the map.  e.g. [Päälafka](http://usefulaaltomap.fi/#!/select/main)
 * Group views, e.g. see all [public secureprint printers](http://usefulaaltomap.fi/#!/select/secureprint).
 * Data shared with HSL journey planner.  Can do one-click to go to OpenStreetMap, HSL, or Google routing to any location.  HSL can even tell you how to go through buildings now.
