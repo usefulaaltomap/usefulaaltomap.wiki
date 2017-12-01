@@ -25,7 +25,7 @@ Instructions for tagging anything else (non-buildings) can be found in the OSM w
 
 
 
-# Buildings
+## Buildings
 ```
 name
 name:fi
@@ -59,8 +59,8 @@ We want to use standard openstreetmap tags as much as possible, but we have some
 
 Note: the git repo has some JOSM presets for these.
 
-# General
-## `usefuaaltomap:show`
+## General
+### `usefuaaltomap:show`
 
 Overrides the UsefulAaltoMap logic to cause the the object to appear/not appear on the map.  Example use case: a non-public service entrance which would normally not appear on UsefulAaltoMap, but someone has requested appear.
 ```
@@ -70,7 +70,7 @@ usefulaaltomap:show
                    (unset) # Use default logic
 ```
 
-## `usefulaaltomap:id`
+### `usefulaaltomap:id`
 
 For some objects (e.g. rooms), IDs (for URLs) are automatically created from building + name/ref/other data.  Sometimes, however, an object should have a more simpler permanent ID.  For example, lecture room T1 should be "T1", not "T-T1".  This can be used to override this as needed, when standard logic is not flexible enough.  We don't use the tag `ref` because we aren't guaranteed to match with refs (also, we use refs for room numbers, which are the more unique identifiers)
 ```
@@ -79,7 +79,7 @@ usefulaaltomap:id
                  (unset)   # Use default logic
 ```
 
-## `usefulaaltomap:uid`
+### `usefulaaltomap:uid`
 (Under consideration) This will be a "Human unique ID", which is what people might be expected to use in daily conversation/announcements about this object.  This may overlap .  Over time, we may develop logic to allow this to be combined with `usefulaaltomap:id`, and/or.
 ```
 usefulaaltomap:uid
@@ -87,10 +87,8 @@ usefulaaltomap:uid
                  (unset)    # currently undefined...
 ```
 
-
-
-# Rooms
-We tag important rooms like classrooms.  We are focusing on the public ones (where general students can walk without it being weird), but anything is fair game.  Private (where a arbitrary person walking would be unusual) should only be mapped with consent of the inhabitants.
+## Rooms
+We tag important rooms like classrooms.  We are focusing on the public ones (where general students can walk without it being weird), but anything is fair game.  Private (where a arbitrary person walking would be unusual) should only be mapped with consent of the inhabitants.  http://wiki.openstreetmap.org/wiki/Key:room
 ```
 room=class         # I have just used room=class so far.
 name=              # Whatever name is: "U9", "T4", "Name", "U9 Nokia"
@@ -99,8 +97,8 @@ level=0            # floor number minus one.  Explicit zero if floor 1, unlike O
 access=university  # Usually put this for all rooms.  Would be access=private for things in a non-public space.
 ```
 
-# Printers
-I try to map the public secureprint printers so far: public meaning ones which general students could use without walking into a place which is primarily for a limited group of people.  Other printers could still be added with access=private (same criteria as above).
+## Printers
+I try to map the public secureprint printers so far: public meaning ones which general students could use without walking into a place which is primarily for a limited group of people.  Other printers could still be added with access=private (same criteria as above).  http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dprinter
 ```
 amenity=printer       # Basic OSM tag
 printer=secureprint   # We only capture printers with this
