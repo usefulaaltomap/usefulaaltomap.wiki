@@ -59,9 +59,38 @@ We want to use standard openstreetmap tags as much as possible, but we have some
 
 Note: the git repo has some JOSM presets for these.
 
+# General
+## `usefuaaltomap:show`
+
+Overrides the UsefulAaltoMap logic to cause the the object to appear/not appear on the map.  Example use case: a non-public service entrance which would normally not appear on UsefulAaltoMap, but someone has requested appear.
+```
+usefulaaltomap:show
+                   =yes    # always show
+                   =no     # never show
+                   (unset) # Use default logic
+```
+
+## `usefulaaltomap:id`
+
+For some objects (e.g. rooms), IDs (for URLs) are automatically created from building + name/ref/other data.  Sometimes, however, an object should have a more simpler permanent ID.  For example, lecture room T1 should be "T1", not "T-T1".  This can be used to override this as needed, when standard logic is not flexible enough.  We don't use the tag `ref` because we aren't guaranteed to match with refs (also, we use refs for room numbers, which are the more unique identifiers)
+```
+usefulaaltomap:id
+                 =<id>
+                 (unset)   # Use default logic
+```
+
+## `usefulaaltomap:uid`
+(Under consideration) This will be a "Human unique ID", which is what people might be expected to use in daily conversation/announcements about this object.  This may overlap .  Over time, we may develop logic to allow this to be combined with `usefulaaltomap:id`, and/or.
+```
+usefulaaltomap:uid
+                 =<name>    # Use this for the "Unique ID:" display
+                 (unset)    # currently undefined...
+```
+
+
 
 # Rooms
-We tag important rooms like classrooms.  We are focusing on the public ones (where general students can walk without it being weird), but anything is fair game.  Private (where a arbitrary person walking would be unusual) should only be mapped with consent of the inhabitents.
+We tag important rooms like classrooms.  We are focusing on the public ones (where general students can walk without it being weird), but anything is fair game.  Private (where a arbitrary person walking would be unusual) should only be mapped with consent of the inhabitants.
 ```
 room=class         # I have just used room=class so far.
 name=              # Whatever name is: "U9", "T4", "Name", "U9 Nokia"
