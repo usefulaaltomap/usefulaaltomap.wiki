@@ -72,7 +72,7 @@ usefulaaltomap:show
 
 ### `usefulaaltomap:id`
 
-For some objects (e.g. rooms), IDs (for URLs) are automatically created from building + name/ref/other data.  Sometimes, however, an object should have a more simpler permanent ID.  For example, lecture room T1 should be "T1", not "T-T1".  This can be used to override this as needed, when standard logic is not flexible enough.  We don't use the tag `ref` because we aren't guaranteed to match with refs (also, we use refs for room numbers, which are the more unique identifiers)
+For some objects (e.g. rooms), IDs (for URLs) are automatically created from building + name/ref/other data.  Sometimes, however, an object should have a more simpler permanent ID.  For example, lecture room T1 should be "T1", not "T-T1" or "T-C202".  This can be used to override the standard logic when it is not flexible enough (or when the proper ID is not derivable from other data.  We don't use the tag `ref` because we aren't guaranteed to match with refs (also, we use refs for room numbers, which are the more unique identifiers)
 ```
 usefulaaltomap:id
                  =<id>
