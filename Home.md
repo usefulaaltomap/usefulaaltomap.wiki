@@ -2,6 +2,10 @@
 
 This is a collaborative, open-source project: please contribute data, and if you want, code or design!
 
+![xkcd 773 on university websites](https://imgs.xkcd.com/comics/university_website.png)
+
+([xkcd 773 on university websites](https://xkcd.com/773/))
+
 # Features
 * Searchable by location.  Unlimited number and types of objects.
 * Tri-lingual names, e.g. [the (real) main building](http://usefulaaltomap.fi/#!/select/main)
